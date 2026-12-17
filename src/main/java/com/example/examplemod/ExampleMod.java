@@ -43,7 +43,7 @@ public class ExampleMod {
 
 
         ExampleCreativeTabs.register(modEventBus);
-        ExampleItems.register(modEventBus);
+        SmithingTemplates.register(modEventBus);
         ExampleBlocks.register(modEventBus);
     }
 
